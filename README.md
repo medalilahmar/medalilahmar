@@ -1,10 +1,8 @@
 <h1 align="center">Welcome to My Profile</h1>
 
-<h3 align="center">Mohamed Ali Lahmar</h3>
-
 <p align="center">
-  <b>Cloud & DevOps Engineer</b><br/>
-  DevSecOps &nbsp;|&nbsp; Kubernetes &nbsp;|&nbsp; Infrastructure as Code &nbsp;|&nbsp; AIOps
+  <b>Mohamed Ali Lahmar</b> &nbsp;|&nbsp; Cloud & DevOps Engineer &nbsp;|&nbsp;
+  DevSecOps &nbsp;·&nbsp; Kubernetes &nbsp;·&nbsp; Infrastructure as Code &nbsp;·&nbsp; AIOps
 </p>
 
 <p align="center">
@@ -86,10 +84,6 @@ Open to opportunities in Tunisia or abroad.
 ---
 
 ## GitHub
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=medalilahmar&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10&margin-h=10" alt="GitHub trophies"/>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=medalilahmar&theme=github-dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak"/>
