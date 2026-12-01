@@ -1,42 +1,87 @@
-# Hi there, I'm Mohamed 👋
+<div align="center">
 
-Welcome to my GitHub profile! I'm an aspiring **Cloud & Security Engineer** passionate about **IoT, DevOps, and Software Development**.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E40AF&height=190&section=header&text=Mohamed%20Ali%20Lahmar&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descSize=18&descAlignY=58" alt="Header" width="100%"/>
 
-### 🛠️ Technologies & Tools
+**Cloud Computing  |  DevOps & DevSecOps  |  Kubernetes  |  Infrastructure as Code  |  AIOps**
 
-#### **💻 Programming Languages**
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-ali-lahmar-5b0065225)
+[![Email](https://img.shields.io/badge/Email-1E40AF?style=flat-square&logo=gmail&logoColor=white)](mailto:medalilahmar00@gmail.com)
+![Location](https://img.shields.io/badge/Location-Tunis%2C%20Tunisia-0F172A?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Open%20to%20opportunities-15803D?style=flat-square)
 
-#### **☁️ Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![OpenStack](https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-
-#### **🖥️ Frameworks & Tools**
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![SpringBoot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white)
-
-## 🏆 GitHub Trophies
-![Trophies](https://github-profile-trophy.vercel.app/?username=medalilahmar&theme=dark&row=1&column=5)
-
-## 📫 Contact Me
-- **📧 Email**: medalilahmar00@gmail.com
-- **🔗 LinkedIn**: [Mohamed Ali Lahmar](https://www.linkedin.com/in/mohamed-ali-lahmar-5b0065225)
+</div>
 
 ---
 
+## About
+
+Computer engineer (ESPRIT, class of 2026) specialized in cloud infrastructure and DevOps/DevSecOps.
+I design and automate CI/CD pipelines, containerized platforms on Kubernetes, and infrastructure as code
+across AWS, Azure and OpenStack, with a strong focus on security and observability.
+
+I am looking for a Cloud / DevOps Engineer position in Tunisia or abroad.
+
+## Focus Areas
+
+| Domain | What I work on |
+| :-- | :-- |
+| **Cloud and Infrastructure** | AWS, Azure, OpenStack, VPC design, high-availability private cloud |
+| **CI/CD and Automation** | Jenkins, GitHub Actions, GitLab CI/CD, Ansible, Terraform |
+| **Containers and Orchestration** | Docker, Kubernetes, k3s, GitOps with ArgoCD |
+| **DevSecOps** | SAST, SCA and DAST in pipelines (Semgrep, Snyk, OWASP ZAP), automated security gates |
+| **Observability and SIEM** | Prometheus, Grafana, Loki, ELK, Wazuh, MISP |
+| **AIOps and MLOps** | Anomaly detection, LLM and RAG agents, MLflow, DVC |
+
+## Tech Stack
+
+**Cloud and DevOps**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,ansible,jenkins,githubactions,gitlab,linux,bash&perline=11" alt="Cloud and DevOps"/>
+</p>
+
+**Monitoring and Security**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,kibana&perline=11" alt="Monitoring"/>
+</p>
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,cs,c,cpp,php&perline=11" alt="Languages"/>
+</p>
+
+**Frameworks and AI**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,angular,react,fastapi,dotnet,pytorch&perline=11" alt="Frameworks"/>
+</p>
+
+## Currently
+
+- Building **SentinelOps**, an AIOps platform on Kubernetes: deep-learning anomaly detection, RAG-based incident analysis agents, MLOps and GitOps.
+- Deepening Kubernetes and Terraform in view of CKA and Terraform Associate certifications.
+
+## GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/medalilahmar">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=medalilahmar&show_icons=true&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/medalilahmar">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medalilahmar&layout=compact&hide_border=true&theme=github_dark&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top languages"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+Feel free to reach out for collaboration or opportunities.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E40AF&height=100&section=footer" alt="Footer" width="100%"/>
+
+</div>
