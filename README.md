@@ -22,7 +22,6 @@ I'm a computer engineer specialized in cloud infrastructure and DevOps / DevSecO
 - Deploying and operating cloud-native infrastructure
 - Integrating security into every stage of the lifecycle (DevSecOps)
 - Exploring AIOps and applied machine learning
-- Open to opportunities in Tunisia or abroad
 
 ---
 
@@ -54,6 +53,10 @@ I'm a computer engineer specialized in cloud infrastructure and DevOps / DevSecO
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
   <img src="https://img.shields.io/badge/ELK_Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="ELK Stack"/>
   <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube"/>
+  <img src="https://img.shields.io/badge/Semgrep-1B2A3A?style=for-the-badge&logo=semgrep&logoColor=white" alt="Semgrep"/>
+  <img src="https://img.shields.io/badge/Snyk-4C4A73?style=for-the-badge&logo=snyk&logoColor=white" alt="Snyk"/>
+  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white" alt="Trivy"/>
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
 </p>
 
 **Languages**
