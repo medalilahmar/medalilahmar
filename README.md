@@ -15,7 +15,7 @@
 
 ## About
 
-Computer engineer (ESPRIT, class of 2026) specialized in cloud infrastructure and DevOps / DevSecOps. I automate CI/CD pipelines, run containerized platforms on Kubernetes and manage infrastructure as code, with a focus on security, observability and applied AI.
+Computer engineer specialized in cloud infrastructure and DevOps / DevSecOps. I automate CI/CD pipelines, run containerized platforms on Kubernetes and manage infrastructure as code, with a focus on security, observability and applied AI.
 
 Open to opportunities in Tunisia or abroad.
 
@@ -75,16 +75,8 @@ Open to opportunities in Tunisia or abroad.
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/>
 </p>
 
----
-
-## Featured Project
-
-**SentinelOps** is an AIOps platform on Kubernetes combining deep-learning anomaly detection, RAG-based incident analysis agents, MLOps pipelines and GitOps delivery.
-
----
 
 ## GitHub
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=medalilahmar&theme=github-dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak"/>
 </p>
